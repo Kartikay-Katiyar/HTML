@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Pure HTML & CSS Pricing Cards</title>
+    <style>
+    body {
+        margin: 0;
+        padding: 40px 20px;
+        font-family: Arial, sans-serif;
+        background-color: #f0f2f5;
+        color: #333;
+        text-align: center;
+    }
+
+    h1 {
+        margin-bottom: 30px;
+    }
+      /* Responsive 3-Column Grid */
+    .pricing-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+        max-width: 900px;
+        margin: 0 auto;
+    }
+      /* Individual Card Styling */
+    .plan-card {
+        background: #ffffff;
+        border-radius: 12px;
+        padding: 30px 20px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+        transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+    }
+
+      /* Lift effect on hover (Pure CSS interactivity) */
+    .plan-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+    }
+
+      /* Highlighted Middle Card */
+    .featured {
+        border: 2px solid #007bff;
+    }
+
+    .price {
+        font-size: 32px;
+        font-weight: bold;
+        color: #007bff;
+        margin: 15px 0;
+    }
+
+    ul {
+        list-style: none;
+        padding: 0;
+        margin: 20px 0;
+        line-height: 2;
+    }
+
+    .btn {
+        display: inline-block;
+        padding: 10px 24px;
+        background-color: #007bff;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 6px;
+        transition: background-color 0.2s;
+    }
+
+    .btn:hover {
+        background-color: #0056b3;
+    }
+    </style>
+</head>
+<body>
+    <h1>Choose Your Plan</h1>
+
+    <div class="pricing-grid">
+    <!-- Basic Plan -->
+    <div class="plan-card">
+        <h2>Basic</h2>
+        <div class="price">$9/mo</div>
+        <ul>
+            <li>5 Projects</li>
+            <li>10 GB Storage</li>
+            <li>Email Support</li>
+        </ul>
+        <a href="#" class="btn">Get Started</a>
+    </div>
+
+    <!-- Pro Plan (Featured) -->
+    <div class="plan-card featured">
+        <h2>Pro</h2>
+        <div class="price">$19/mo</div>
+        <ul>
+            <li>Unlimited Projects</li>
+            <li>50 GB Storage</li>
+            <li>Priority Support</li>
+        </ul>
+        <a href="#" class="btn">Get Started</a>
+    </div>
+
+    <!-- Team Plan -->
+    <div class="plan-card">
+        <h2>Team</h2>
+        <div class="price">$49/mo</div>
+        <ul>
+        <li>Unlimited Everything</li>
+        <li>200 GB Storage</li>
+        <li>24/7 Dedicated Help</li>
+        </ul>
+        <a href="#" class="btn">Get Started</a>
+    </div>
+    </div>
+</body>
+</html>
