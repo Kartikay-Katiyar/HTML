@@ -1,0 +1,44 @@
+body {
+    text-align: center;
+    background-color: #abf0f0;
+    }
+input {
+    display: none;
+    }
+label {
+    font-size: 70px;
+    cursor: pointer;
+    }
+label::before {
+    content: "📦";
+    }
+#a:checked + label::before {
+    content: "❌";
+    }
+#b:checked + label::before {
+    content: "⭐";
+    }
+#c:checked + label::before {
+    content: "❌";
+    }
+h1{
+    color: #d80a0a;
+}
+button {
+    background-color: #d80a0a;
+    color: rgb(8, 7, 7);
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;    
+    }
+button:hover {
+        background-color: #ceea31;
+    }
+    label[for="a"]:hover,
+label[for="b"]:hover,
+label[for="c"]:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+        
